@@ -8,6 +8,7 @@ by: ablack94
 tags:
   - hardware
   - physics
+parent: physics
 levels:
   "1": "Knows the basics: lenses, reflection, laser safety."
   "2": Sets up simple beam paths and aligns mirrors and lenses.
