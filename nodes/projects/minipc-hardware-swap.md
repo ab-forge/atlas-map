@@ -20,6 +20,8 @@ needs:
   - skill: linux
     level: 3
 owner: ablack94
+repos:
+  - ab-forge/minipc-hardware-swap
 ---
 Andrew's Origimagic A1 mini PC (Ryzen 7 7840HS) died abruptly, leaving 32 GB of DDR5 SO-DIMM RAM, a 1 TB Kingston PCIe Gen4 NVMe SSD, and an Intel `AX210NGW` Wi-Fi 6E card intact. Rather than rebuying RAM and storage in another prebuilt, he transplanted the parts into a barebones Minisforum UM870 Slim (Ryzen 7 8745H), pulled his files off the BitLocker-encrypted Windows drive from an Ubuntu Live USB, and wiped the machine to NixOS.
 
